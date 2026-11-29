@@ -509,7 +509,9 @@
     "topic": "Les billets de trésorerie pour diversifier sa trésorerie d'entreprise",
     "category": "investissement",
     "angle": "Pourquoi et comment une PME marocaine peut placer ses excédents de trésorerie à court terme sur le marché monétaire ?",
-    "used": false
+    "used": true,
+    "generatedAt": "2026-11-29T16:42:09.031Z",
+    "slug": "les-billets-de-tresorerie-pour-diversifier-sa-tresorerie-dentreprise"
   },
   {
     "topic": "Le transfert de portefeuille boursier d'un broker à un autre",
