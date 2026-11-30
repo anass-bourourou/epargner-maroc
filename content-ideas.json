@@ -517,7 +517,9 @@
     "topic": "Le transfert de portefeuille boursier d'un broker à un autre",
     "category": "epargne",
     "angle": "Quelle est la procédure exacte et les frais cachés lors du changement d'intermédiaire en instruments financiers au Maroc ?",
-    "used": false
+    "used": true,
+    "generatedAt": "2026-11-30T20:46:41.101Z",
+    "slug": "le-transfert-de-portefeuille-boursier-dun-broker-a-un-autre"
   },
   {
     "topic": "L'assurance transport de marchandises pour les e-commerçants",
