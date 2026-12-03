@@ -525,7 +525,9 @@
     "topic": "L'assurance transport de marchandises pour les e-commerçants",
     "category": "assurances",
     "angle": "Comment protéger sa colissimo ou ses expéditions nationales contre la casse et le vol pendant l'acheminement routier ?",
-    "used": false
+    "used": true,
+    "generatedAt": "2026-12-03T09:47:17.287Z",
+    "slug": "lassurance-transport-de-marchandises-pour-les-e-commercants"
   },
   {
     "topic": "Le nantissement de contrat d'assurance-vie",
