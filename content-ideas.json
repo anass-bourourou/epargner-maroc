@@ -541,7 +541,9 @@
     "topic": "Les SICAV monétaires face aux comptes sur carnet",
     "category": "epargne",
     "angle": "Comparatif chiffré du rendement net fiscal après prélèvement libératoire pour un investisseur particulier prudent.",
-    "used": false
+    "used": true,
+    "generatedAt": "2026-12-05T16:47:27.196Z",
+    "slug": "les-sicav-monetaires-face-aux-comptes-sur-carnet"
   },
   {
     "topic": "La domiciliation bancaire des associations et fondations",
