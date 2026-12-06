@@ -549,7 +549,9 @@
     "topic": "La domiciliation bancaire des associations et fondations",
     "category": "banques",
     "angle": "Quels sont les justificatifs spécifiques exigés par les banques marocaines pour ouvrir et faire fonctionner un compte associatif ?",
-    "used": false
+    "used": true,
+    "generatedAt": "2026-12-06T16:47:36.384Z",
+    "slug": "la-domiciliation-bancaire-des-associations-et-fondations"
   },
   {
     "topic": "L'emprunt participatif Ijara Mountahia Bitamlik",
