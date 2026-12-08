@@ -560,5 +560,67 @@
     "used": true,
     "generatedAt": "2026-12-07T21:21:19.697Z",
     "slug": "lemprunt-participatif-ijara-mountahia-bitamlik"
+  },
+  {
+    "topic": "Les baux emphytéotiques au Maroc pour acquérir du foncier agricole",
+    "category": "investissement",
+    "angle": "Exploiter des terres sans les acheter comptant grâce à un montage notarié à long terme.",
+    "used": true,
+    "generatedAt": "2026-12-08T20:00:05.273Z",
+    "slug": "les-baux-emphyteotiques-au-maroc-pour-acquerir-du-foncier-agricole"
+  },
+  {
+    "topic": "Le statut fiscal des artistes et intermittents marocains face aux banques",
+    "category": "banques",
+    "angle": "Obtenir un prêt immobilier ou un découvert permanent avec des revenus irréguliers.",
+    "used": false
+  },
+  {
+    "topic": "L'assurance mortalité-bétail pour les éleveurs au Maroc",
+    "category": "assurances",
+    "angle": "Protéger son cheptel ovin et bovin contre les épizooties et la sécheresse.",
+    "used": false
+  },
+  {
+    "topic": "Le rachat de trimestres de retraite CNSS pour anticiper sa cessation d'activité",
+    "category": "epargne",
+    "angle": "Calculer l'impact financier réel d'un versement rétroactif sur sa future pension.",
+    "used": false
+  },
+  {
+    "topic": "Le micro-crédit participatif pour l'artisanat rural non bancarisé",
+    "category": "credit",
+    "angle": "Financer son stock de matière première sans recourir aux réseaux bancaires classiques.",
+    "used": false
+  },
+  {
+    "topic": "L'assurance décennale pour les petits artisans du bâtiment",
+    "category": "assurances",
+    "angle": "Éviter la radiation judiciaire en cas de malfaçon sur un chantier résidentiel.",
+    "used": false
+  },
+  {
+    "topic": "La location-gérance de fonds de commerce à Casablanca",
+    "category": "investissement",
+    "angle": "Reprendre une activité commerciale existante avec un apport minimal de trésorerie.",
+    "used": false
+  },
+  {
+    "topic": "Le nantissement de marché public pour obtenir une ligne de trésorerie",
+    "category": "credit",
+    "angle": "Mobiliser des factures étatiques non échues auprès de son banquier pour payer ses fournisseurs.",
+    "used": false
+  },
+  {
+    "topic": "Le registre national électronique des sûretés mobilières",
+    "category": "banques",
+    "angle": "Gager son matériel informatique ou ses stocks sans se dessaisir de son outil de travail.",
+    "used": false
+  },
+  {
+    "topic": "L'assurance cyber-risques pour les agences web marocaines",
+    "category": "assurances",
+    "angle": "Couvrir son entreprise face aux demandes de rançongiciels et aux fuites de données clients.",
+    "used": false
   }
 ]
