@@ -573,7 +573,9 @@
     "topic": "Le statut fiscal des artistes et intermittents marocains face aux banques",
     "category": "banques",
     "angle": "Obtenir un prêt immobilier ou un découvert permanent avec des revenus irréguliers.",
-    "used": false
+    "used": true,
+    "generatedAt": "2026-12-09T23:02:45.220Z",
+    "slug": "le-statut-fiscal-des-artistes-et-intermittents-marocains-face-aux-banques"
   },
   {
     "topic": "L'assurance mortalité-bétail pour les éleveurs au Maroc",
