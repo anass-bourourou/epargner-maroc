@@ -581,7 +581,9 @@
     "topic": "L'assurance mortalité-bétail pour les éleveurs au Maroc",
     "category": "assurances",
     "angle": "Protéger son cheptel ovin et bovin contre les épizooties et la sécheresse.",
-    "used": false
+    "used": true,
+    "generatedAt": "2026-12-11T01:02:18.021Z",
+    "slug": "lassurance-mortalite-betail-pour-les-eleveurs-au-maroc"
   },
   {
     "topic": "Le rachat de trimestres de retraite CNSS pour anticiper sa cessation d'activité",
