@@ -597,7 +597,9 @@
     "topic": "Le micro-crédit participatif pour l'artisanat rural non bancarisé",
     "category": "credit",
     "angle": "Financer son stock de matière première sans recourir aux réseaux bancaires classiques.",
-    "used": false
+    "used": true,
+    "generatedAt": "2026-12-12T23:39:49.601Z",
+    "slug": "le-micro-credit-participatif-pour-lartisanat-rural-non-bancarise"
   },
   {
     "topic": "L'assurance décennale pour les petits artisans du bâtiment",
