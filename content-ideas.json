@@ -589,7 +589,9 @@
     "topic": "Le rachat de trimestres de retraite CNSS pour anticiper sa cessation d'activité",
     "category": "epargne",
     "angle": "Calculer l'impact financier réel d'un versement rétroactif sur sa future pension.",
-    "used": false
+    "used": true,
+    "generatedAt": "2026-12-12T01:07:08.638Z",
+    "slug": "le-rachat-de-trimestres-de-retraite-cnss-pour-anticiper-sa-cessation-dactivite"
   },
   {
     "topic": "Le micro-crédit participatif pour l'artisanat rural non bancarisé",
