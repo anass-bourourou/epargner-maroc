@@ -613,7 +613,9 @@
     "topic": "La location-gérance de fonds de commerce à Casablanca",
     "category": "investissement",
     "angle": "Reprendre une activité commerciale existante avec un apport minimal de trésorerie.",
-    "used": false
+    "used": true,
+    "generatedAt": "2026-12-16T18:38:56.010Z",
+    "slug": "la-location-gerance-de-fonds-de-commerce-a-casablanca"
   },
   {
     "topic": "Le nantissement de marché public pour obtenir une ligne de trésorerie",
