@@ -605,7 +605,9 @@
     "topic": "L'assurance décennale pour les petits artisans du bâtiment",
     "category": "assurances",
     "angle": "Éviter la radiation judiciaire en cas de malfaçon sur un chantier résidentiel.",
-    "used": false
+    "used": true,
+    "generatedAt": "2026-12-16T03:26:34.172Z",
+    "slug": "lassurance-decennale-pour-les-petits-artisans-du-batiment"
   },
   {
     "topic": "La location-gérance de fonds de commerce à Casablanca",
