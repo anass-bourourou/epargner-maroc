@@ -621,7 +621,9 @@
     "topic": "Le nantissement de marché public pour obtenir une ligne de trésorerie",
     "category": "credit",
     "angle": "Mobiliser des factures étatiques non échues auprès de son banquier pour payer ses fournisseurs.",
-    "used": false
+    "used": true,
+    "generatedAt": "2026-12-17T14:52:45.249Z",
+    "slug": "le-nantissement-de-marche-public-pour-obtenir-une-ligne-de-tresorerie"
   },
   {
     "topic": "Le registre national électronique des sûretés mobilières",
