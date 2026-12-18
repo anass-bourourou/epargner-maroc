@@ -629,7 +629,9 @@
     "topic": "Le registre national électronique des sûretés mobilières",
     "category": "banques",
     "angle": "Gager son matériel informatique ou ses stocks sans se dessaisir de son outil de travail.",
-    "used": false
+    "used": true,
+    "generatedAt": "2026-12-18T14:42:37.639Z",
+    "slug": "le-registre-national-electronique-des-suretes-mobilieres"
   },
   {
     "topic": "L'assurance cyber-risques pour les agences web marocaines",
