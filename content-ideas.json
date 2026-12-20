@@ -640,5 +640,67 @@
     "used": true,
     "generatedAt": "2026-12-19T13:48:41.075Z",
     "slug": "lassurance-cyber-risques-pour-les-agences-web-marocaines"
+  },
+  {
+    "topic": "Les certificats de sukuk au Maroc : comprendre le rendement et la liquidité",
+    "category": "investissement",
+    "angle": "Analyser la performance réelle de ces titres obligataires islamiques pour un investisseur particulier cherchant à diversifier son portefeuille hors de la bourse classique.",
+    "used": true,
+    "generatedAt": "2026-12-20T14:02:33.330Z",
+    "slug": "les-certificats-de-sukuk-au-maroc-comprendre-le-rendement-et-la-liquidite"
+  },
+  {
+    "topic": "Le micro-affacturage pour les prestataires de services indépendants",
+    "category": "credit",
+    "angle": "Comment céder ses factures impayées à court terme pour obtenir du cash immédiatement sans attendre les délais de paiement des grands donneurs d'ordres.",
+    "used": false
+  },
+  {
+    "topic": "L'assurance caution pour les promoteurs immobiliers et l'achat sur plan",
+    "category": "assurances",
+    "angle": "Décrypter la garantie de restitution des averses en cas de retard de livraison d'un appartement neuf auprès d'un promoteur au Maroc.",
+    "used": false
+  },
+  {
+    "topic": "La gestion des comptes inactifs et des avoirs en déshérence dans les banques marocaines",
+    "category": "banques",
+    "angle": "Quelles sont les démarches et les seuils appliqués par Bank Al-Mughrib avant le transfert des vieux comptes oubliés vers le Trésor public.",
+    "used": false
+  },
+  {
+    "topic": "Le statut fiscal des loueurs en meublé professionnels et non professionnels",
+    "category": "epargne",
+    "angle": "Optimiser la fiscalité de ses revenus locatifs courte durée type Airbnb en choisissant le bon régime d'imposition au Maroc.",
+    "used": false
+  },
+  {
+    "topic": "L'assurance invalidité permanente partielle pour les professions à risque",
+    "category": "assurances",
+    "angle": "Comment vérifier les barèmes d'indemnisation des compagnies pour ne pas se retrouver sans revenus en cas d'accident de la circulation ou de travail.",
+    "used": false
+  },
+  {
+    "topic": "Le crédit-bail immobilier professionnel : alternative au prêt bancaire classique",
+    "category": "credit",
+    "angle": "Financer l'acquisition de ses murs de bureau ou de son local commercial à travers le leasing immobilier d'entreprise.",
+    "used": false
+  },
+  {
+    "topic": "Les fonds de placement à capital garanti distribués par les banques de réseau",
+    "category": "epargne",
+    "angle": "Disséquer le rendement net de frais d'entrée de ces produits sécurisés comparé à un simple compte sur carnet fiscalisé.",
+    "used": false
+  },
+  {
+    "topic": "L'assurance multirisque des exploitations horticoles et serres agricoles",
+    "category": "assurances",
+    "angle": "Protéger ses cultures sous serre contre les intempéries et la grêle grâce aux contrats spécifiques validés par l'ACAPS.",
+    "used": false
+  },
+  {
+    "topic": "L'ouverture de comptes conjoints professionnels pour les sociétés en cours de création",
+    "category": "banques",
+    "angle": "Gérer la période transitoire de blocage du capital social en attendant l'immatriculation au registre du commerce.",
+    "used": false
   }
 ]
