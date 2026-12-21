@@ -653,7 +653,9 @@
     "topic": "Le micro-affacturage pour les prestataires de services indépendants",
     "category": "credit",
     "angle": "Comment céder ses factures impayées à court terme pour obtenir du cash immédiatement sans attendre les délais de paiement des grands donneurs d'ordres.",
-    "used": false
+    "used": true,
+    "generatedAt": "2026-12-21T17:31:39.423Z",
+    "slug": "le-micro-affacturage-pour-les-prestataires-de-services-independants"
   },
   {
     "topic": "L'assurance caution pour les promoteurs immobiliers et l'achat sur plan",
