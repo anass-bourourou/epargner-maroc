@@ -1,0 +1,130 @@
+---
+import Button from '../ui/Button.astro';
+import EditorialLabel from '../ui/EditorialLabel.astro';
+
+// -----------------------------------------------------------------------------
+// Premium product card — Budget Familial Pro
+//
+// Promotes the paid XLSX deliverable above-the-fold-ish without turning the
+// homepage into a sales page. Editorial tone, measured typography, forest
+// accent on the right column so it stands out from the surrounding sections
+// without breaking the warm ivory baseline.
+// -----------------------------------------------------------------------------
+
+const features = [
+  '12 onglets prêts à l’emploi',
+  'Simulateurs crédit & retraite',
+  'Comparateur de placements',
+  'Fiscalité marocaine (CSC, IR, BVC)',
+];
+---
+
+<section
+  class="border-b border-[color:var(--color-border)] bg-[color:var(--color-surface-muted)]"
+>
+  <div class="container-wide section-py">
+    <div
+      class="grid gap-10 overflow-hidden rounded-[var(--radius-md)] border border-[color:var(--color-border-strong)] bg-[color:var(--color-surface)] md:grid-cols-12 md:gap-0"
+    >
+      <!-- Left: editorial copy -->
+      <div class="p-8 md:col-span-7 md:p-12 lg:p-14">
+        <EditorialLabel class="mb-5">Outil Premium</EditorialLabel>
+        <h2
+          class="max-w-[18ch] text-[clamp(1.75rem,2.8vw,2.375rem)] leading-[1.15]"
+        >
+          Un fichier Excel pensé pour les familles marocaines.
+        </h2>
+        <p
+          class="mt-5 max-w-[56ch] text-[1.0625rem] leading-relaxed text-[color:var(--color-foreground-muted)]"
+        >
+          Suivre son budget, simuler un crédit immobilier, projeter sa retraite,
+          comparer un livret à un OPCVM — avec la fiscalité marocaine prise en
+          compte. Un paiement unique, pas d’abonnement, mises à jour gratuites.
+        </p>
+
+        <ul class="mt-7 grid gap-3 sm:grid-cols-2">
+          {
+            features.map((feature) => (
+              <li class="flex items-start gap-2.5 text-[0.9375rem] leading-snug text-[color:var(--color-foreground)]">
+                <span
+                  aria-hidden="true"
+                  class="mt-1.5 inline-block h-[6px] w-[6px] shrink-0 rounded-full bg-[color:var(--color-primary)]"
+                />
+                <span>{feature}</span>
+              </li>
+            ))
+          }
+        </ul>
+
+        <div class="mt-8 flex flex-wrap items-center gap-4">
+          <Button
+            as="a"
+            href="https://anassbr.gumroad.com/l/budget-maroc"
+            variant="primary"
+            size="lg"
+            iconRight="arrow-right"
+          >
+            Obtenir le fichier — 149 DH
+          </Button>
+          <Button
+            as="a"
+            href="/budget-familial-pro.xlsx"
+            variant="text"
+            iconRight="arrow-right"
+          >
+            Essayer la version gratuite
+          </Button>
+        </div>
+      </div>
+
+      <!-- Right: price / specs sidebar -->
+      <aside
+        class="flex flex-col justify-between border-t border-[color:var(--color-border)] bg-[color:var(--color-forest-900)] p-8 text-[color:var(--color-ivory-50)] md:col-span-5 md:border-l md:border-t-0 md:p-12"
+      >
+        <div>
+          <p
+            class="text-[0.75rem] font-semibold uppercase tracking-[0.22em] text-[color:var(--color-sage-300)]"
+          >
+            Budget Familial Pro
+          </p>
+
+          <div class="mt-6 flex items-baseline gap-2">
+            <span
+              class="num font-[var(--font-display)] text-[clamp(3rem,5vw,3.75rem)] font-medium leading-none"
+            >
+              149
+            </span>
+            <span class="num text-[1rem] font-medium tracking-wide">
+              DH
+            </span>
+          </div>
+          <p class="mt-2 text-[0.9375rem] text-[color:var(--color-sage-300)]">
+            Paiement unique · fichier à vie · support par e-mail
+          </p>
+
+          <dl class="mt-8 space-y-3 text-[0.9375rem]">
+            <div class="flex items-baseline justify-between gap-6">
+              <dt class="text-[color:var(--color-sage-300)]">Format</dt>
+              <dd class="num font-medium">.xlsx (Excel / Numbers)</dd>
+            </div>
+            <div class="flex items-baseline justify-between gap-6">
+              <dt class="text-[color:var(--color-sage-300)]">Devise</dt>
+              <dd class="num font-medium">MAD</dd>
+            </div>
+            <div class="flex items-baseline justify-between gap-6">
+              <dt class="text-[color:var(--color-sage-300)]">Mises à jour</dt>
+              <dd class="num font-medium">Gratuites à vie</dd>
+            </div>
+          </dl>
+        </div>
+
+        <p
+          class="mt-8 text-[0.75rem] leading-relaxed text-[color:var(--color-sage-500)]"
+        >
+          Paiement sécurisé via Gumroad (Stripe, PayPal, carte bancaire).
+          Facture automatique.
+        </p>
+      </aside>
+    </div>
+  </div>
+</section>
