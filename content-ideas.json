@@ -661,7 +661,9 @@
     "topic": "L'assurance caution pour les promoteurs immobiliers et l'achat sur plan",
     "category": "assurances",
     "angle": "Décrypter la garantie de restitution des averses en cas de retard de livraison d'un appartement neuf auprès d'un promoteur au Maroc.",
-    "used": false
+    "used": true,
+    "generatedAt": "2026-12-22T15:31:57.741Z",
+    "slug": "lassurance-caution-pour-les-promoteurs-immobiliers-et-lachat-sur-plan"
   },
   {
     "topic": "La gestion des comptes inactifs et des avoirs en déshérence dans les banques marocaines",
