@@ -5,6 +5,7 @@ import EditorialLabel from '../../../components/ui/EditorialLabel.astro';
 import Divider from '../../../components/ui/Divider.astro';
 import Button from '../../../components/ui/Button.astro';
 import CalculatorDisclaimer from '../../../components/calculators/CalculatorDisclaimer.astro';
+import CalculatorUpsell from '../../../components/calculators/CalculatorUpsell.astro';
 import NewsletterSection from '../../../components/home/NewsletterSection.astro';
 import { SavingsCalculator } from '../../../components/calculators/SavingsCalculator';
 ---
@@ -44,6 +45,8 @@ import { SavingsCalculator } from '../../../components/calculators/SavingsCalcul
       de la fiscalité et des conditions du contrat.
     </CalculatorDisclaimer>
   </div>
+
+  <CalculatorUpsell tool="epargne" />
 
   <!-- Editorial content -->
   <section class="border-t border-[color:var(--color-border)] bg-[color:var(--color-surface-muted)]/40">
