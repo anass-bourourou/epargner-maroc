@@ -1,9 +1,12 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Hero from '../components/home/Hero.astro';
+import TrustStrip from '../components/home/TrustStrip.astro';
 import ValueSection from '../components/home/ValueSection.astro';
 import ToolsSection from '../components/home/ToolsSection.astro';
+import PremiumProductCard from '../components/home/PremiumProductCard.astro';
 import FeaturedArticles from '../components/home/FeaturedArticles.astro';
+import InlineNewsletter from '../components/home/InlineNewsletter.astro';
 import EpargneSection from '../components/home/EpargneSection.astro';
 import CategorySection from '../components/home/CategorySection.astro';
 import AssurancesSection from '../components/home/AssurancesSection.astro';
@@ -16,9 +19,15 @@ import NewsletterSection from '../components/home/NewsletterSection.astro';
   description="Épargne, banques, assurances, crédit, investissement : articles, guides, outils et comparatifs pour prendre de meilleures décisions financières au Maroc."
 >
   <Hero />
+  <TrustStrip />
   <ValueSection />
   <ToolsSection />
+
+  <PremiumProductCard />
+
   <FeaturedArticles />
+
+  <InlineNewsletter />
 
   <EpargneSection />
 
