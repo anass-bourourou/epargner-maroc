@@ -5,11 +5,11 @@ import HeroChart from './HeroChart.astro';
 ---
 
 <section class="border-b border-[color:var(--color-border)]">
-  <div class="container-wide pt-16 pb-20 md:pt-20 md:pb-24 lg:pt-28 lg:pb-32">
+  <div class="container-wide pt-14 pb-16 md:pt-16 md:pb-20 lg:pt-20 lg:pb-24">
     <div class="grid gap-12 lg:grid-cols-12 lg:gap-16">
       <!-- Editorial column -->
       <div class="lg:col-span-7 lg:pt-4">
-        <EditorialLabel class="mb-6">Épargner Maroc</EditorialLabel>
+        <EditorialLabel class="mb-6">Publication indépendante · Maroc</EditorialLabel>
         <h1
           class="max-w-[14ch] text-[clamp(2.5rem,6vw,4.75rem)] leading-[1.02] tracking-[-0.02em]"
         >
@@ -18,13 +18,18 @@ import HeroChart from './HeroChart.astro';
         <p
           class="mt-7 max-w-[52ch] text-[1.125rem] leading-relaxed text-[color:var(--color-foreground-muted)]"
         >
-          Conseils, outils et comparatifs pour prendre de meilleures décisions
-          financières. Une publication indépendante, en français, pensée pour
-          le contexte marocain.
+          Articles, simulateurs et comparatifs — sans jargon, sans sponsor
+          caché, avec la fiscalité marocaine prise en compte.
         </p>
         <div class="mt-8 flex flex-wrap items-center gap-4">
-          <Button as="a" href="/outils/" variant="primary" size="lg" iconRight="arrow-right">
-            Explorer les outils
+          <Button
+            as="a"
+            href="/outils/calculateur-epargne/"
+            variant="primary"
+            size="lg"
+            iconRight="arrow-right"
+          >
+            Simuler mon épargne
           </Button>
           <Button as="a" href="/guides/" variant="text">
             Lire les guides

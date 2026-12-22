@@ -1,0 +1,43 @@
+---
+// Trust strip — placed directly under the hero to establish credibility
+// immediately. Three concise signals: cadence, independence, approach.
+// Uses the existing design tokens (no new colors, no new primitives).
+
+const items = [
+  {
+    stat: 'Hebdomadaire',
+    label: 'Publication indépendante',
+  },
+  {
+    stat: '100%',
+    label: 'Sans jargon, sans sponsor caché',
+  },
+  {
+    stat: 'Fiscalité MA',
+    label: 'IR, CSC, BVC, OPCVM, BAM',
+  },
+];
+---
+
+<section
+  class="border-b border-[color:var(--color-border)] bg-[color:var(--color-surface)]"
+>
+  <div class="container-wide py-6 md:py-7">
+    <ul
+      class="grid grid-cols-1 gap-6 sm:grid-cols-3 sm:gap-8"
+    >
+      {
+        items.map((item) => (
+          <li class="flex items-baseline gap-3 sm:gap-4">
+            <span class="num shrink-0 text-[1rem] font-semibold tracking-tight text-[color:var(--color-primary)] md:text-[1.0625rem]">
+              {item.stat}
+            </span>
+            <span class="text-[0.9375rem] leading-snug text-[color:var(--color-foreground-muted)]">
+              {item.label}
+            </span>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</section>

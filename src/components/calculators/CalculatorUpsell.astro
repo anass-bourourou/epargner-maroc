@@ -1,0 +1,150 @@
+---
+import Button from '../ui/Button.astro';
+import EditorialLabel from '../ui/EditorialLabel.astro';
+
+// -----------------------------------------------------------------------------
+// Calculator upsell — shown directly under each free calculator.
+//
+// Contextualizes Budget Familial Pro to what the user just simulated:
+// the Excel file turns the one-shot estimate into a persistent, auditable,
+// multi-scenario workspace with the fiscal details the web tool omits.
+//
+// Editorial tone — no pressure selling. The free calculator stays useful
+// on its own; the Pro file is an optional continuation.
+// -----------------------------------------------------------------------------
+
+type ToolKey = 'epargne' | 'credit' | 'budget';
+
+interface Props {
+  tool: ToolKey;
+  class?: string;
+}
+
+const { tool, class: className = '' } = Astro.props as Props;
+
+const content: Record<
+  ToolKey,
+  { eyebrow: string; headline: string; body: string; bullets: string[] }
+> = {
+  epargne: {
+    eyebrow: 'Aller plus loin',
+    headline: 'Et après la simulation ?',
+    body:
+      "Le simulateur donne une projection ponctuelle. Le fichier Budget Familial Pro permet de la vivre mois par mois, avec vos vrais revenus, vos vraies dépenses, et plusieurs scénarios en parallèle.",
+    bullets: [
+      "Comparer livret, OPCVM et assurance-vie dans un même tableau",
+      "Tenir compte de la fiscalité marocaine (CSC, IR, retenues BVC)",
+      "Garder une trace annuelle — pas une estimation volatile",
+    ],
+  },
+  credit: {
+    eyebrow: 'Aller plus loin',
+    headline: 'Au-delà de la mensualité estimée.',
+    body:
+      "Cette simulation n'inclut ni l'assurance emprunteur, ni les frais de dossier, ni le tableau d'amortissement mois par mois. Le fichier Budget Familial Pro traite ces trois points dans un seul onglet dédié.",
+    bullets: [
+      "Tableau d'amortissement complet (capital / intérêts / assurance)",
+      "Mensualité TOTALE assurance comprise",
+      "Comparaison de deux offres de crédit côte à côte",
+    ],
+  },
+  budget: {
+    eyebrow: 'Aller plus loin',
+    headline: 'Du calcul ponctuel au suivi mensuel.',
+    body:
+      "Ce calculateur donne une photographie instantanée. Le fichier Budget Familial Pro est conçu pour le suivi sur 12 mois — avec revenus, dépenses, épargne et imprévus répartis dans des onglets reliés.",
+    bullets: [
+      "12 mois reliés avec consolidation annuelle automatique",
+      "Catégories budget détaillées et personnalisables",
+      "Tableau de bord récapitulatif + graphiques intégrés",
+    ],
+  },
+};
+
+const { eyebrow, headline, body, bullets } = content[tool];
+---
+
+<section
+  class={`border-t border-[color:var(--color-border)] bg-[color:var(--color-surface-muted)] ${className}`}
+>
+  <div class="container-wide py-14 md:py-16">
+    <div
+      class="grid gap-10 overflow-hidden rounded-[var(--radius-md)] border border-[color:var(--color-border-strong)] bg-[color:var(--color-surface)] md:grid-cols-12 md:gap-0"
+    >
+      <!-- Left: copy -->
+      <div class="p-8 md:col-span-8 md:p-10">
+        <EditorialLabel class="mb-4">{eyebrow}</EditorialLabel>
+        <h2
+          class="max-w-[22ch] text-[clamp(1.5rem,2.4vw,2rem)] leading-[1.15]"
+        >
+          {headline}
+        </h2>
+        <p
+          class="mt-4 max-w-[60ch] text-[1rem] leading-relaxed text-[color:var(--color-foreground-muted)]"
+        >
+          {body}
+        </p>
+        <ul class="mt-6 grid gap-2.5">
+          {
+            bullets.map((bullet) => (
+              <li class="flex items-start gap-2.5 text-[0.9375rem] leading-snug text-[color:var(--color-foreground)]">
+                <span
+                  aria-hidden="true"
+                  class="mt-1.5 inline-block h-[6px] w-[6px] shrink-0 rounded-full bg-[color:var(--color-primary)]"
+                />
+                <span>{bullet}</span>
+              </li>
+            ))
+          }
+        </ul>
+        <div class="mt-7 flex flex-wrap items-center gap-4">
+          <Button
+            as="a"
+            href="https://anassbr.gumroad.com/l/budget-maroc"
+            variant="primary"
+            iconRight="arrow-right"
+          >
+            Obtenir le fichier Pro — 149 DH
+          </Button>
+          <Button
+            as="a"
+            href="/budget-familial-pro.xlsx"
+            variant="text"
+            iconRight="arrow-right"
+          >
+            Essayer la version gratuite
+          </Button>
+        </div>
+      </div>
+
+      <!-- Right: price stub -->
+      <aside
+        class="flex flex-col justify-center gap-4 border-t border-[color:var(--color-border)] bg-[color:var(--color-forest-900)] p-8 text-[color:var(--color-ivory-50)] md:col-span-4 md:border-l md:border-t-0 md:p-10"
+      >
+        <p
+          class="text-[0.75rem] font-semibold uppercase tracking-[0.22em] text-[color:var(--color-sage-300)]"
+        >
+          Budget Familial Pro
+        </p>
+        <div class="flex items-baseline gap-2">
+          <span
+            class="num font-[var(--font-display)] text-[clamp(2.5rem,4vw,3.25rem)] font-medium leading-none"
+          >
+            149
+          </span>
+          <span class="num text-[0.9375rem] font-medium tracking-wide">
+            DH
+          </span>
+        </div>
+        <p class="text-[0.9375rem] text-[color:var(--color-sage-300)]">
+          Paiement unique · fichier à vie
+        </p>
+        <ul class="mt-2 space-y-1.5 text-[0.8125rem] text-[color:var(--color-sage-300)]">
+          <li>· 12 onglets prêts à l'emploi</li>
+          <li>· Format .xlsx (Excel / Numbers)</li>
+          <li>· Mises à jour gratuites</li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</section>

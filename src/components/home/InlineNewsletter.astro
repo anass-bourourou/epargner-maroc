@@ -1,0 +1,173 @@
+---
+import Input from '../ui/Input.astro';
+import Button from '../ui/Button.astro';
+import EditorialLabel from '../ui/EditorialLabel.astro';
+
+// -----------------------------------------------------------------------------
+// Inline newsletter — a compact, early-in-the-page signup form.
+//
+// Mirrors NewsletterSection's backend contract (same Cloudflare Worker,
+// same payload, same success/error states) but renders in the ivory baseline,
+// not on a dark band. Uses unique DOM ids so it can coexist with the dark
+// footer-side form on the same page.
+// -----------------------------------------------------------------------------
+
+const WORKER_URL =
+  'https://newsletter-epargner-maroc.anassbr01.workers.dev/';
+
+interface Props {
+  class?: string;
+}
+
+const { class: className = '' } = Astro.props as Props;
+---
+
+<section
+  class={`border-b border-[color:var(--color-border)] bg-[color:var(--color-surface)] ${className}`}
+>
+  <div class="container-wide py-14 md:py-16">
+    <div class="grid gap-10 md:grid-cols-12 md:items-end md:gap-12">
+      <div class="md:col-span-6">
+        <EditorialLabel class="mb-4">Lettre hebdomadaire</EditorialLabel>
+        <h2
+          class="max-w-[22ch] text-[clamp(1.5rem,2.4vw,2rem)] leading-[1.15]"
+        >
+          Un article utile, chaque vendredi matin.
+        </h2>
+        <p
+          class="mt-4 max-w-[52ch] text-[1rem] leading-relaxed text-[color:var(--color-foreground-muted)]"
+        >
+          Rejoignez les lecteurs qui prennent de meilleures décisions
+          financières chaque semaine. Un seul e-mail, pas plus. Désinscription
+          en un clic.
+        </p>
+      </div>
+
+      <div class="md:col-span-6">
+        <!-- Form (visible par défaut) -->
+        <form
+          id="newsletter-inline-form"
+          class="flex flex-col gap-4 sm:flex-row sm:items-end"
+          aria-describedby="newsletter-inline-note"
+          novalidate
+        >
+          <div class="flex-1">
+            <Input
+              id="newsletter-inline-email"
+              name="email"
+              label="Votre e-mail"
+              type="email"
+              placeholder="vous@exemple.ma"
+              autocomplete="email"
+              required
+            />
+          </div>
+          <Button type="submit" size="lg" iconRight="arrow-right">
+            Je m'inscris
+          </Button>
+        </form>
+
+        <!-- Message de succès -->
+        <div
+          id="newsletter-inline-success"
+          hidden
+          class="rounded-[var(--radius-sm)] border border-[color:var(--color-border-strong)] bg-[color:var(--color-sage-50)] p-5"
+          role="status"
+          aria-live="polite"
+        >
+          <p
+            class="text-[1rem] font-medium text-[color:var(--color-foreground-strong)]"
+          >
+            ✅ Merci — inscription confirmée.
+          </p>
+          <p
+            class="mt-1 text-[0.875rem] text-[color:var(--color-foreground-muted)]"
+          >
+            Vous recevrez notre prochaine lettre vendredi matin. Vérifiez vos
+            spams si l’e-mail de bienvenue tarde.
+          </p>
+        </div>
+
+        <!-- Message d'erreur -->
+        <div
+          id="newsletter-inline-error"
+          hidden
+          class="rounded-[var(--radius-sm)] border border-[color:var(--color-terracotta-700)]/40 bg-[color:var(--color-terracotta-100)] p-4"
+          role="alert"
+        >
+          <p
+            id="newsletter-inline-error-text"
+            class="text-[0.9375rem] text-[color:var(--color-terracotta-800)]"
+          >
+            Une erreur est survenue. Merci de réessayer dans un instant.
+          </p>
+        </div>
+
+        <p
+          id="newsletter-inline-note"
+          class="mt-4 text-[0.75rem] leading-relaxed text-[color:var(--color-foreground-subtle)]"
+        >
+          Vos données ne sont ni revendues ni partagées. Désinscription en un
+          clic depuis chaque e-mail.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script is:inline define:vars={{ WORKER_URL }}>
+  (function () {
+    var form = document.getElementById('newsletter-inline-form');
+    var successBox = document.getElementById('newsletter-inline-success');
+    var errorBox = document.getElementById('newsletter-inline-error');
+    var errorText = document.getElementById('newsletter-inline-error-text');
+
+    if (!form || !successBox || !errorBox || !errorText) return;
+
+    form.addEventListener('submit', function (event) {
+      event.preventDefault();
+
+      var emailInput = form.querySelector('input[type="email"]');
+      var email = emailInput ? String(emailInput.value || '').trim() : '';
+
+      if (!email) {
+        errorText.textContent = 'Veuillez saisir votre e-mail.';
+        errorBox.hidden = false;
+        return;
+      }
+
+      var submitButton = form.querySelector('button[type="submit"]');
+      if (submitButton) submitButton.setAttribute('disabled', 'disabled');
+      errorBox.hidden = true;
+
+      fetch(WORKER_URL, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email: email }),
+      })
+        .then(function (response) {
+          return response.json().then(function (data) {
+            return { status: response.status, data: data };
+          });
+        })
+        .then(function (result) {
+          if (result.status === 200 && result.data && result.data.ok) {
+            form.hidden = true;
+            successBox.hidden = false;
+          } else {
+            errorText.textContent =
+              (result.data && result.data.error) ||
+              'Une erreur est survenue. Merci de réessayer dans un instant.';
+            errorBox.hidden = false;
+            if (submitButton) submitButton.removeAttribute('disabled');
+          }
+        })
+        .catch(function () {
+          errorText.textContent =
+            'Erreur réseau. Merci de vérifier votre connexion et réessayer.';
+          errorBox.hidden = false;
+          if (submitButton) submitButton.removeAttribute('disabled');
+        });
+    });
+  })();
+</script>
