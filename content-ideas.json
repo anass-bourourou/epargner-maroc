@@ -669,7 +669,9 @@
     "topic": "La gestion des comptes inactifs et des avoirs en déshérence dans les banques marocaines",
     "category": "banques",
     "angle": "Quelles sont les démarches et les seuils appliqués par Bank Al-Mughrib avant le transfert des vieux comptes oubliés vers le Trésor public.",
-    "used": false
+    "used": true,
+    "generatedAt": "2026-12-24T15:22:54.862Z",
+    "slug": "la-gestion-des-comptes-inactifs-et-des-avoirs-en-desherence-dans-les-banques-mar"
   },
   {
     "topic": "Le statut fiscal des loueurs en meublé professionnels et non professionnels",
