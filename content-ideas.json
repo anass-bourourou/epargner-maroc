@@ -685,7 +685,9 @@
     "topic": "L'assurance invalidité permanente partielle pour les professions à risque",
     "category": "assurances",
     "angle": "Comment vérifier les barèmes d'indemnisation des compagnies pour ne pas se retrouver sans revenus en cas d'accident de la circulation ou de travail.",
-    "used": false
+    "used": true,
+    "generatedAt": "2026-12-26T14:39:34.826Z",
+    "slug": "lassurance-invalidite-permanente-partielle-pour-les-professions-a-risque"
   },
   {
     "topic": "Le crédit-bail immobilier professionnel : alternative au prêt bancaire classique",
