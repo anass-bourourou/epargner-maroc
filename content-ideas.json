@@ -693,7 +693,9 @@
     "topic": "Le crédit-bail immobilier professionnel : alternative au prêt bancaire classique",
     "category": "credit",
     "angle": "Financer l'acquisition de ses murs de bureau ou de son local commercial à travers le leasing immobilier d'entreprise.",
-    "used": false
+    "used": true,
+    "generatedAt": "2026-12-27T15:01:51.066Z",
+    "slug": "le-credit-bail-immobilier-professionnel-alternative-au-pret-bancaire-classique"
   },
   {
     "topic": "Les fonds de placement à capital garanti distribués par les banques de réseau",
