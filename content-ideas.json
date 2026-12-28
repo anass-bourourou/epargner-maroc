@@ -701,7 +701,9 @@
     "topic": "Les fonds de placement à capital garanti distribués par les banques de réseau",
     "category": "epargne",
     "angle": "Disséquer le rendement net de frais d'entrée de ces produits sécurisés comparé à un simple compte sur carnet fiscalisé.",
-    "used": false
+    "used": true,
+    "generatedAt": "2026-12-28T18:29:54.287Z",
+    "slug": "les-fonds-de-placement-a-capital-garanti-distribues-par-les-banques-de-reseau"
   },
   {
     "topic": "L'assurance multirisque des exploitations horticoles et serres agricoles",
