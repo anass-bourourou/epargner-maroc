@@ -709,7 +709,9 @@
     "topic": "L'assurance multirisque des exploitations horticoles et serres agricoles",
     "category": "assurances",
     "angle": "Protéger ses cultures sous serre contre les intempéries et la grêle grâce aux contrats spécifiques validés par l'ACAPS.",
-    "used": false
+    "used": true,
+    "generatedAt": "2026-12-29T16:12:39.845Z",
+    "slug": "lassurance-multirisque-des-exploitations-horticoles-et-serres-agricoles"
   },
   {
     "topic": "L'ouverture de comptes conjoints professionnels pour les sociétés en cours de création",
