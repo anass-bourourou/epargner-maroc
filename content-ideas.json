@@ -720,5 +720,149 @@
     "used": true,
     "generatedAt": "2026-12-30T15:49:40.873Z",
     "slug": "louverture-de-comptes-conjoints-professionnels-pour-les-societes-en-cours-de-cre"
+  },
+  {
+    "topic": "Carte bancaire bloquée après 3 codes PIN erronés : que faire au Maroc",
+    "category": "banques",
+    "angle": "Différence entre carte bloquée au TPE et carte capturée par le GAB, comment la récupérer, et quand faire opposition.",
+    "used": false
+  },
+  {
+    "topic": "Carte perdue ou volée au Maroc : faire opposition étape par étape",
+    "category": "banques",
+    "angle": "Bloquer la carte depuis l'application, appeler la banque, porter plainte si besoin et contester les opérations frauduleuses.",
+    "used": false
+  },
+  {
+    "topic": "Paiement en ligne refusé avec une carte marocaine : les causes et les solutions",
+    "category": "banques",
+    "angle": "Dotation e-commerce, activation du paiement en ligne, 3D Secure, plafond, site étranger : les vérifications à faire.",
+    "used": false
+  },
+  {
+    "topic": "Double débit sur une carte bancaire : comment se faire rembourser au Maroc",
+    "category": "banques",
+    "angle": "Reconnaître un double prélèvement, attendre la régularisation, puis faire une réclamation avec les bonnes preuves.",
+    "used": false
+  },
+  {
+    "topic": "Plafond de carte bancaire au Maroc : comment le connaître et l'augmenter",
+    "category": "banques",
+    "angle": "Plafond de retrait et plafond de paiement, augmentation temporaire depuis l'application ou en agence.",
+    "used": false
+  },
+  {
+    "topic": "Utiliser sa carte marocaine à l'étranger : frais, dotation touristique et conseils",
+    "category": "banques",
+    "angle": "Activer l'usage international, comprendre les frais de change et de retrait, et éviter les blocages en voyage.",
+    "used": false
+  },
+  {
+    "topic": "Virement instantané au Maroc : fonctionnement, délais et frais",
+    "category": "banques",
+    "angle": "Différence avec le virement classique, disponibilité le week-end, plafonds et précautions avant d'envoyer.",
+    "used": false
+  },
+  {
+    "topic": "Ouvrir un compte bancaire au Maroc : documents demandés et étapes",
+    "category": "banques",
+    "angle": "Pièces à fournir pour un salarié, un étudiant ou un indépendant, compte en ligne ou en agence, délais.",
+    "used": false
+  },
+  {
+    "topic": "Fermer un compte bancaire au Maroc : la procédure et les pièges à éviter",
+    "category": "banques",
+    "angle": "Lettre de clôture, solde des frais, restitution de la carte et du chéquier, prélèvements restants.",
+    "used": false
+  },
+  {
+    "topic": "Comment contester une opération bancaire au Maroc : réclamation et recours",
+    "category": "banques",
+    "angle": "Délais, preuves à conserver, réclamation écrite à la banque, puis recours auprès de Bank Al-Maghrib ou du médiateur.",
+    "used": false
+  },
+  {
+    "topic": "Compte sur carnet au Maroc : taux, plafond et fiscalité expliqués simplement",
+    "category": "epargne",
+    "angle": "Comment le taux est fixé, ce que rapporte réellement le carnet après impôt, et quand l'utiliser.",
+    "used": false
+  },
+  {
+    "topic": "Comment épargner avec un petit salaire au Maroc",
+    "category": "epargne",
+    "angle": "Méthode concrète pour mettre de côté même 200 à 500 DH par mois, sans se priver de l'essentiel.",
+    "used": false
+  },
+  {
+    "topic": "Où placer son argent au Maroc en 2027 : carnet, compte à terme, OPCVM ou Bourse",
+    "category": "epargne",
+    "angle": "Comparer liquidité, risque et rendement des placements accessibles aux particuliers.",
+    "used": false
+  },
+  {
+    "topic": "Assurance vie au Maroc : comment ça marche et à quoi ça sert",
+    "category": "assurances",
+    "angle": "Contrat d'épargne ou de prévoyance, fiscalité, rachat, bénéficiaires : les bases avant de signer.",
+    "used": false
+  },
+  {
+    "topic": "Assurance crédit immobilier au Maroc : ce qu'elle couvre et comment payer moins",
+    "category": "assurances",
+    "angle": "Décès, invalidité, perte d'emploi : les garanties exigées, et comment comparer les offres.",
+    "used": false
+  },
+  {
+    "topic": "Assurance auto au Maroc : comment payer moins cher sans être mal couvert",
+    "category": "assurances",
+    "angle": "Comprendre tiers, tiers étendu et tous risques, franchise et bonus, et comparer les devis.",
+    "used": false
+  },
+  {
+    "topic": "Crédit immobilier au Maroc : conditions, apport et taux d'endettement",
+    "category": "credit",
+    "angle": "Ce que les banques regardent dans un dossier, l'apport attendu et le calcul de la capacité d'emprunt.",
+    "used": false
+  },
+  {
+    "topic": "Crédit à la consommation au Maroc : calculer le vrai coût avant de signer",
+    "category": "credit",
+    "angle": "Lire l'offre, comprendre le TEG et l'assurance, et comparer deux propositions.",
+    "used": false
+  },
+  {
+    "topic": "Que faire si on ne peut plus payer son crédit au Maroc",
+    "category": "credit",
+    "angle": "Prévenir la banque, demander un réaménagement ou un report, et éviter le fichage.",
+    "used": false
+  },
+  {
+    "topic": "Chèque sans provision au Maroc : ce que risque l'émetteur et le bénéficiaire",
+    "category": "banques",
+    "angle": "Incident de paiement, régularisation, interdiction de chéquier et recours du bénéficiaire.",
+    "used": false
+  },
+  {
+    "topic": "Fiscalité des plus-values boursières au Maroc : ce que paie le particulier",
+    "category": "investissement",
+    "angle": "Taux applicables, retenue par l'intermédiaire, exonérations et déclaration.",
+    "used": false
+  },
+  {
+    "topic": "Investir en Bourse de Casablanca quand on débute : ouvrir un compte titres",
+    "category": "investissement",
+    "angle": "Choisir un intermédiaire, frais de courtage, premiers ordres et erreurs fréquentes.",
+    "used": false
+  },
+  {
+    "topic": "OPCVM au Maroc : choisir entre monétaire, obligataire et actions",
+    "category": "investissement",
+    "angle": "Comprendre les catégories, le niveau de risque et l'horizon de placement adapté.",
+    "used": false
+  },
+  {
+    "topic": "Bons du Trésor pour les particuliers au Maroc : rendement et fiscalité",
+    "category": "investissement",
+    "angle": "Comment souscrire, à quel horizon, et ce que rapportent réellement les bons du Trésor après impôt.",
+    "used": false
   }
 ]
