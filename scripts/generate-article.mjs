@@ -133,8 +133,8 @@ async function refillQueue(ideas) {
   };
 
   const response = await generateStructured({
-    systemPrompt: `Tu es rédacteur en chef d'Épargner Maroc, publication marocaine de finance personnelle. Propose 10 nouveaux sujets d'articles pertinents pour un lecteur marocain, RADICALEMENT DIFFÉRENTS de ceux déjà publiés ou en file (thème, angle, mots-clés). Répartir entre epargne, banques, assurances, credit, investissement. Angles pratiques, pas conceptuels. Contexte Bank Al-Maghrib, ACAPS, Bourse de Casablanca. Retourner strictement le JSON.`,
-    userPrompt: `Articles déjà publiés :\n${publishedTitles.map((t) => '- ' + t).join('\n') || '(aucun)'}\n\nSujets déjà proposés :\n${existingTopics.map((t) => '- ' + t).join('\n') || '(aucun)'}\n\nPropose 10 NOUVEAUX sujets radicalement différents des thèmes ci-dessus. Aucun recoupement de mots-clés majeurs.`,
+    systemPrompt: `Tu es rédacteur en chef d'Épargner Maroc, publication marocaine de finance personnelle grand public. Propose 10 nouveaux sujets que des particuliers marocains (salariés, étudiants, familles, MRE) tapent réellement dans Google : questions pratiques du quotidien sur la carte bancaire, le compte, les frais, les virements, l'épargne, le crédit, l'assurance et les placements simples. Formule chaque sujet comme une recherche Google (« comment… », « que faire si… », « quel taux… », « c'est quoi… »). ÉVITE les sujets de niche ou professionnels (agriculture, élevage, artisans du bâtiment, marchés publics, titrisation, entreprises, montages juridiques complexes). Pas de doublon avec les articles déjà publiés ou en file. Répartir entre epargne, banques, assurances, credit, investissement. Contexte Bank Al-Maghrib, ACAPS, AMMC, Bourse de Casablanca. Retourner strictement le JSON.`,
+    userPrompt: `Articles déjà publiés :\n${publishedTitles.map((t) => '- ' + t).join('\n') || '(aucun)'}\n\nSujets déjà proposés :\n${existingTopics.map((t) => '- ' + t).join('\n') || '(aucun)'}\n\nPropose 10 NOUVEAUX sujets grand public, recherchés par des particuliers au Maroc, sans doublon avec les titres ci-dessus.`,
     schema: IDEAS_SCHEMA,
     temperature: 0.9,
   });
