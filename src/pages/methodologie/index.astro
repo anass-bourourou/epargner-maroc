@@ -23,33 +23,18 @@ import NewsletterSection from '../../components/home/NewsletterSection.astro';
     </header>
 
     <div class="article-prose mt-12">
-      <h2>Deux types de contenus</h2>
+      <h2>Comment nous rédigeons</h2>
       <p>
-        Nos publications se répartissent en deux catégories, clairement
-        distinguées sur chaque page :
+        Nos contenus sont rédigés avec l'aide d'outils de rédaction, dont des
+        outils d'intelligence artificielle, à partir d'un brief éditorial et
+        de sources publiques marocaines. Chaque nouvel article est relu et
+        validé par l'auteur avant sa publication.
       </p>
-      <ul>
-        <li><strong>Articles rédigés par un humain</strong> : rédaction intégrale par un contributeur humain, avec vérification manuelle des sources.</li>
-        <li><strong>Articles rédigés avec assistance IA</strong> : rédaction initiale par un modèle de langage (Gemini), suivie d'une revue automatisée par un second modèle indépendant qui vérifie la cohérence, l'absence de fabrication de données et le respect de notre ligne éditoriale. Chaque article de ce type porte un bandeau de transparence visible en tête, indiquant le score de revue.</li>
-      </ul>
-
-      <h2>Pourquoi l'IA</h2>
-      <p>Nous utilisons l'IA pour trois raisons éditoriales :</p>
-      <ol>
-        <li><strong>Régularité</strong> : publier plusieurs articles par semaine sans dépendre de la disponibilité d'un rédacteur unique.</li>
-        <li><strong>Couverture</strong> : traiter un large éventail de sujets finance marocaine (épargne, banques, assurances, crédit, investissement) avec une qualité homogène.</li>
-        <li><strong>Coût</strong> : maintenir une publication indépendante sans publicité ni sponsoring, financée uniquement par son auteur.</li>
-      </ol>
-
-      <h2>Le pipeline de production</h2>
-      <p>Chaque article automatique passe par cinq étapes vérifiables :</p>
-      <ol>
-        <li><strong>Génération</strong> : un modèle Gemini rédige l'article à partir d'un brief éditorial et d'un contexte marocain défini par un rédacteur humain.</li>
-        <li><strong>Filtrage anti-fabrication</strong> : un filtre automatisé vérifie la présence de statistiques précises non sourcées (taux exacts, prix, pourcentages précis). Ces contenus sont soit reformulés en cadre méthodologique, soit signalés à revue humaine.</li>
-        <li><strong>Revue automatique adversariale</strong> : un second modèle indépendant relit l'article avec pour consigne de trouver les erreurs, les affirmations non fondées et les risques juridiques. Il attribue un score de 0 à 100.</li>
-        <li><strong>Décision de publication</strong> : si le score est supérieur à 75 et sans risque critique, l'article est publié automatiquement. Sinon, il est mis en revue humaine sous forme de demande de relecture.</li>
-        <li><strong>Publication</strong> : l'article est déployé sur le site avec le bandeau de transparence indiquant le score, un rappel de vérifier les données spécifiques auprès de sources officielles, et un email de signalement d'erreur.</li>
-      </ol>
+      <p>
+        Nous évitons les chiffres instantanés non sourcés (taux exacts, tarifs
+        d'une banque précise) : ces informations changent vite et doivent être
+        vérifiées auprès de l'établissement concerné.
+      </p>
 
       <h2>Sources et vérification</h2>
       <p>Nos articles s'appuient sur des sources publiquement accessibles :</p>
