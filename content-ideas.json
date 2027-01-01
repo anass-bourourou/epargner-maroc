@@ -725,7 +725,9 @@
     "topic": "Carte bancaire bloquée après 3 codes PIN erronés : que faire au Maroc",
     "category": "banques",
     "angle": "Différence entre carte bloquée au TPE et carte capturée par le GAB, comment la récupérer, et quand faire opposition.",
-    "used": false
+    "used": true,
+    "generatedAt": "2027-01-01T16:18:05.060Z",
+    "slug": "carte-bancaire-bloquee-apres-3-codes-pin-errones-que-faire-au-maroc"
   },
   {
     "topic": "Carte perdue ou volée au Maroc : faire opposition étape par étape",
